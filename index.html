@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cumin Brunch & Café — Desayunos y brunch en el Eixample de Barcelona. Ingredientes frescos, café de especialidad, ambiente acogedor." />
+  <meta name="theme-color" content="#2C1A0E" />
+  <title>Cumin Brunch & Café | Barcelona</title>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+
+  <!-- Fraunces (display) + Jost (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400;1,9..144,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+
+
+  <!-- =====================================================
+       NAVIGATION
+  ====================================================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container" role="navigation" aria-label="Navegación principal">
+
+      <a href="#inicio" class="nav-logo" aria-label="Cumin Brunch & Café — inicio">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <span class="logo-text">Cumin</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#inicio"   data-i18n="nav.home">Inicio</a></li>
+        <li><a href="#nosotros" data-i18n="nav.about">Nosotros</a></li>
+        <li><a href="#menu"     data-i18n="nav.menu">Menú</a></li>
+        <li><a href="#galeria"  data-i18n="nav.gallery">Galería</a></li>
+        <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+        <li class="mobile-lang-row" role="group" aria-label="Selección de idioma">
+          <button class="lang-btn active" data-lang="es" aria-pressed="true"  aria-label="Español">ES</button>
+          <span aria-hidden="true">·</span>
+          <button class="lang-btn"        data-lang="ca" aria-pressed="false" aria-label="Català">CAT</button>
+          <span aria-hidden="true">·</span>
+          <button class="lang-btn"        data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="tel:+34602057483" class="nav-cta" aria-label="Llamar a Cumin">
+          <span data-i18n="nav.call">Llámanos</span>
+        </a>
+        <nav class="nav-lang" aria-label="Selección de idioma">
+          <button class="lang-btn active" data-lang="es" aria-pressed="true"  aria-label="Español">ES</button>
+          <span aria-hidden="true">·</span>
+          <button class="lang-btn"        data-lang="ca" aria-pressed="false" aria-label="Català">CAT</button>
+          <span aria-hidden="true">·</span>
+          <button class="lang-btn"        data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </nav>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle"
+        aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+    </nav>
+  </header>
+
+
+  <main id="main">
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+    <section class="hero" id="inicio" aria-label="Bienvenida">
+      <div class="hero-bg">
+        <img src="images/hero3.png"
+             alt="Interior de Cumin Brunch & Café en Barcelona"
+             fetchpriority="high" />
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow eyebrow--light" data-i18n="hero.eyebrow">Brunch · Café · Barcelona</p>
+        <h1 class="hero-title" data-i18n="hero.title">Cumin<br><em>Brunch &amp; Café</em></h1>
+        <p class="hero-tagline" data-i18n="hero.tagline">El rincón del Eixample donde cada mañana sabe mejor</p>
+        <div class="hero-actions">
+          <a href="tel:+34602057483" class="btn btn-primary">
+            <span data-i18n="hero.cta">Llámanos</span>
+          </a>
+          <a href="#menu" class="btn btn-ghost">
+            <span data-i18n="hero.cta2">Ver el menú</span>
+          </a>
+        </div>
+      </div>
+
+      <a href="#nosotros" class="hero-scroll-hint" aria-label="Desplazarse al contenido">
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+
+    <!-- =====================================================
+         ABOUT
+    ====================================================== -->
+    <section class="about section" id="nosotros">
+      <div class="container">
+        <div class="about-grid">
+
+          <div class="about-media reveal">
+            <div class="about-img-primary">
+              <img src="images/image7%20interior.png"
+                   alt="Interior acogedor de Cumin con luz natural"
+                   loading="lazy" />
+            </div>
+            <div class="about-img-accent">
+              <img src="images/image1%20Exterior.png"
+                   alt="Fachada exterior de Cumin Brunch & Café"
+                   loading="lazy" />
+            </div>
+            <div class="about-badge" aria-hidden="true">
+              <span class="about-badge-year">2019</span>
+              <span class="about-badge-label" data-i18n="about.badge">Barcelona</span>
+            </div>
+          </div>
+
+          <div class="about-text reveal">
+            <p class="eyebrow" data-i18n="about.eyebrow">Nuestra historia</p>
+            <h2 class="section-title" data-i18n="about.title">
+              Un rincón donde<br>el tiempo se detiene
+            </h2>
+            <p data-i18n="about.p1">
+              En Cumin creemos que el mejor momento del día merece la mejor comida.
+              Nuestros desayunos y brunchs están hechos con ingredientes de temporada
+              y de proximidad, cocinados cada mañana con dedicación y sin prisa.
+            </p>
+            <p data-i18n="about.p2">
+              Desde 2019, el Eixample tiene un lugar donde el café de especialidad,
+              los huevos benedictinos y los pancakes caseros son la excusa perfecta
+              para reunirse, compartir y tomarse el día con calma.
+            </p>
+            <a href="#menu" class="link-arrow" data-i18n="about.link">
+              Descubrir el menú
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         MENU  (dark section)
+    ====================================================== -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+
+        <div class="menu-header reveal">
+          <p class="eyebrow eyebrow--rust" data-i18n="menu.eyebrow">De la cocina</p>
+          <h2 class="section-title section-title--light" data-i18n="menu.title">Nuestro Menú</h2>
+          <p class="menu-subtitle" data-i18n="menu.subtitle">
+            Productos frescos y de proximidad · Preparados cada mañana con cariño
+          </p>
+        </div>
+
+        <div class="menu-body" id="menu-body">
+          <!-- Populated by js/main.js -->
+        </div>
+
+        <div class="menu-footnotes reveal" id="menu-footnotes">
+          <!-- Populated by js/main.js -->
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         GALLERY — POLAROID CORKBOARD
+    ====================================================== -->
+    <section class="gallery-section section" id="galeria">
+      <div class="container">
+        <div class="gallery-header reveal">
+          <p class="eyebrow" data-i18n="gallery.eyebrow">Nuestro espacio</p>
+          <h2 class="section-title" data-i18n="gallery.title">Galería</h2>
+        </div>
+      </div>
+
+      <div class="gallery-cork">
+
+        <div class="polaroid">
+          <img src="images/image7%20interior.png"
+               alt="Interior acogedor de Cumin con luz natural y mesas de madera"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.1">El rincón favorito</p>
+        </div>
+        <div class="polaroid">
+          <img src="images/image1%20Exterior.png"
+               alt="Fachada exterior de Cumin Brunch & Café en el Eixample"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.2">Te esperamos</p>
+        </div>
+        <div class="polaroid">
+          <img src="images/image4%20full%20breakfast%20.png"
+               alt="Plato completo de English Breakfast con huevos, bacon y tostadas"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.3">English Breakfast</p>
+        </div>
+        <div class="polaroid">
+          <img src="images/image16%20sandwich.png"
+               alt="Sandwich artesanal recién preparado en Cumin"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.4">Algo dulce</p>
+        </div>
+        <div class="polaroid">
+          <img src="images/image8%20exterior.png"
+               alt="Vista de la fachada exterior de Cumin en el Eixample barcelonés"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.5">Buenos días</p>
+        </div>
+        <div class="polaroid">
+          <img src="images/image3%20latte.png"
+               alt="Matcha latte art preparado con cuidado en Cumin"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.6">Matcha con amor</p>
+        </div>
+        <div class="polaroid">
+          <img src="images/image5%20breakfast.png"
+               alt="Desayuno clásico con tostadas y huevos en Cumin"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.7">El clásico</p>
+        </div>
+        <div class="polaroid">
+          <img src="images/image9%20dessert.png"
+               alt="Postre dulce artesanal servido con frutas en Cumin"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.8">Antojo de postre</p>
+        </div>
+        <div class="polaroid">
+          <img src="images/image13%20exterior.png"
+               alt="Entrada y terraza del local de Cumin Brunch & Café en Barcelona"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.9">Ven a vernos</p>
+        </div>
+        <div class="polaroid">
+          <img src="images/image10%20breakfast.png"
+               alt="Pancakes esponjosos con sirope y frutas frescas en Cumin"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.10">Pancakes perfectos</p>
+        </div>
+        <div class="polaroid">
+          <img src="images/image11%20latte.png"
+               alt="Café de especialidad con latte art en taza de cerámica"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.11">Café de especialidad</p>
+        </div>
+        <div class="polaroid">
+          <img src="images/image15%20dessert.png"
+               alt="Postre fresco de temporada elaborado en Cumin"
+               loading="lazy" />
+          <p class="polaroid-caption" data-i18n="gallery.cap.12">Siempre fresco</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         RESERVATIONS CTA
+    ====================================================== -->
+    <section class="reservations section" id="reservas">
+      <div class="container">
+        <div class="reservations-inner reveal">
+          <p class="eyebrow eyebrow--light" data-i18n="res.eyebrow">Te esperamos</p>
+          <h2 class="section-title section-title--light" data-i18n="res.title">
+            Reserva tu mesa
+          </h2>
+          <p class="res-text" data-i18n="res.text">
+            Llámanos o escríbenos por WhatsApp.<br>
+            Sin reserva también puedes venir — atendemos por orden de llegada.
+          </p>
+          <div class="res-actions">
+            <a href="tel:+34602057483" class="btn btn-white">
+              <span data-i18n="res.cta.phone">+34 602 05 74 83</span>
+            </a>
+            <a href="https://wa.me/34602057483" class="btn btn-outline-white" target="_blank" rel="noopener">
+              <span data-i18n="res.cta.wa">WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         LOCATION & HOURS
+    ====================================================== -->
+    <section class="location-section section" id="contacto">
+      <div class="container">
+
+        <div class="location-header reveal">
+          <p class="eyebrow" data-i18n="loc.eyebrow">Encuéntranos</p>
+          <h2 class="section-title" data-i18n="loc.title">Horarios &amp; Ubicación</h2>
+        </div>
+
+        <div class="location-grid">
+
+          <div class="location-map reveal">
+            <iframe
+              title="Mapa de Cumin Brunch & Café, Barcelona"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d474.1!2d2.1756917!3d41.4085246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a3d180d19a6d%3A0xa107af597102c368!2sCumin%20Brunch%20%26%20Caf%C3%A9!5e0!3m2!1sen!2ses!4v1"
+              width="100%"
+              height="450"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <div class="location-info reveal">
+
+            <div class="info-block">
+              <h3 class="info-block-title" data-i18n="loc.hours.title">Horario</h3>
+              <ul class="hours-list" role="list">
+                <li>
+                  <span data-i18n="loc.hours.everyday">Lunes — Domingo</span>
+                  <span>7:00 – 23:00</span>
+                </li>
+              </ul>
+              <p class="hours-note" data-i18n="loc.hours.note">
+                El horario puede variar en festivos
+              </p>
+            </div>
+
+            <div class="info-block">
+              <h3 class="info-block-title" data-i18n="loc.address.title">Dirección</h3>
+              <address>
+                C. de los Castillejos, 310<br />
+                L'Eixample, 08025 Barcelona
+              </address>
+              <p class="address-metro" data-i18n="loc.address.metro">
+                Metro: Sagrada Família (L2 / L5)
+              </p>
+            </div>
+
+            <div class="info-block">
+              <h3 class="info-block-title" data-i18n="loc.contact.title">Contacto</h3>
+              <ul class="contact-list" role="list">
+                <li>
+                  <a href="tel:+34602057483">+34 602 05 74 83</a>
+                </li>
+                <li>
+                  <a href="https://www.instagram.com/cuminbrunchcafe/"
+                     target="_blank" rel="noopener noreferrer"
+                     aria-label="Instagram de Cumin Brunch Café">
+                    @cuminbrunchcafe
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#inicio" class="nav-logo footer-logo" aria-label="Cumin — volver al inicio">
+            <span class="logo-mark" aria-hidden="true">✦</span>
+            <span class="logo-text">Cumin</span>
+          </a>
+          <p class="footer-tagline" data-i18n="footer.tagline">
+            Brunch &amp; café en el corazón del Eixample.<br>Barcelona, desde 2019.
+          </p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/cuminbrunchcafe/"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Instagram de Cumin Brunch Café"
+               class="social-btn">
+              <!-- Instagram icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                   fill="none" stroke="currentColor" stroke-width="1.5"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+              Instagram
+            </a>
+            <a href="#" class="social-btn" aria-label="Facebook de Cumin Brunch Café">
+              <!-- Facebook icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                   fill="none" stroke="currentColor" stroke-width="1.5"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+              Facebook
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navegación del pie de página">
+          <h3 data-i18n="footer.nav.title">Páginas</h3>
+          <ul role="list">
+            <li><a href="#inicio"   data-i18n="nav.home">Inicio</a></li>
+            <li><a href="#nosotros" data-i18n="nav.about">Nosotros</a></li>
+            <li><a href="#menu"     data-i18n="nav.menu">Menú</a></li>
+            <li><a href="#galeria"  data-i18n="nav.gallery">Galería</a></li>
+            <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h3 data-i18n="footer.contact.title">Contacto</h3>
+          <ul role="list">
+            <li><a href="tel:+34602057483">+34 602 05 74 83</a></li>
+            <li>
+              C. de los Castillejos, 310<br>
+              L'Eixample, 08025 Barcelona
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; <span id="footer-year">2025</span>
+          Cumin Brunch &amp; Café —
+          <span data-i18n="footer.rights">Todos los derechos reservados.</span>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
